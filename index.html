@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link href="style.css" rel="stylesheet">
+        <title>Tic Tac Toe☠️</title>
+        <link rel="icon" type="image/x-icon" href="icons8-tic-tac-toe-40.png">
+    </head>
+    <body style="display: flex; justify-content: center; 
+    background: linear-gradient(to bottom,rgb(31, 25, 20),rgba(83, 14, 14, 0.848),rgba(84, 8, 59, 0.848));
+    height:97.8vh; align-items: center; font-family: Arial, Helvetica, sans-serif;">
+
+        <div class="container">
+            <div class="small-containers">
+                <div onclick="tictactoe(1)" class="boxes1"></div>
+                <div onclick="tictactoe(2)" class="boxes2"></div>
+                <div onclick="tictactoe(3)" class="boxes3"></div>
+                <div onclick="tictactoe(4)" class="boxes4"></div>
+                <div onclick="tictactoe(5)" class="boxes5"></div>
+                <div onclick="tictactoe(6)" class="boxes6"></div>
+                <div onclick="tictactoe(7)" class="boxes7"></div>
+                <div onclick="tictactoe(8)" class="boxes8"></div>
+                <div onclick="tictactoe(9)" class="boxes9"></div>
+            </div>
+            <p class="display-value"></p>
+            <button onclick="resetbtn()" class="reset-btn">Reset</button>
+        </div>
+
+        <script src="script.js"></script>
+
+    </body>
+</html>
